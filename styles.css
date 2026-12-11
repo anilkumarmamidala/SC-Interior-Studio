@@ -86,3 +86,11 @@ body{font-size:15px}
 @media(max-width:1050px){.gallery-item img{height:240px}}
 @media(max-width:760px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-item img{height:190px}}
 @media(max-width:390px){.gallery-item img{height:165px}}
+
+/* Larger supplied logo, sized for its wide wordmark ratio */
+.brand-logo{width:210px;height:112px;object-fit:contain}
+.site-header{min-height:130px}
+.footer-three .footer-brand .brand-footer{min-height:138px;padding:6px 13px}
+.footer-three .brand-footer .brand-logo{width:230px;height:123px}
+@media(max-width:1050px) and (min-width:761px){.site-header{min-height:100px}.brand-logo{width:160px;height:86px}.nav-links{gap:10px;font-size:10px}}
+@media(max-width:760px){.site-header{height:94px;min-height:94px}.brand-logo{width:148px;height:79px}.footer-three .footer-brand .brand-footer{min-height:108px;padding:4px 9px}.footer-three .brand-footer .brand-logo{width:175px;height:94px}}
