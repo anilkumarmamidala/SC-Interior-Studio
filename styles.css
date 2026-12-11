@@ -100,3 +100,7 @@ body{font-size:15px}
 .footer-three .footer-bottom>span:first-child{grid-column:2;text-align:center}
 .footer-three .footer-bottom>a{grid-column:3;justify-self:end}
 @media(max-width:760px){.footer-three .footer-bottom{grid-template-columns:1fr auto 1fr;gap:8px}.footer-three .footer-bottom>span:first-child{white-space:nowrap}.footer-three .footer-bottom>a{white-space:nowrap}}
+
+/* Contrast panel to make the light logo stand out in the header */
+.site-header>.brand{background:#292a25;padding:3px 10px;border-radius:3px;box-shadow:0 2px 10px rgba(41,42,37,.12)}
+@media(max-width:760px){.site-header>.brand{padding:2px 7px}}
