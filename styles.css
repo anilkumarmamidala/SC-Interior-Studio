@@ -53,3 +53,13 @@ body{font-size:15px}
 @media(max-width:1050px){.hero-note{display:none}.hero-content{max-width:590px}}
 @media(max-width:760px){.hero h1{font-size:58px}.hero-caption{font-size:9px}}
 
+
+/* Keep the studio intro balanced across desktop and tablet widths. */
+.intro.section-pad{width:100%;padding-left:7.2%;padding-right:7.2%}
+.intro{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:5%;align-items:center}
+.intro-main{min-width:0}
+.intro-main h2{max-width:100%;font-size:clamp(44px,5vw,64px);line-height:1.08}
+.intro-visual{min-width:0;width:100%;margin-top:0}
+.intro-visual img{display:block;width:100%;height:clamp(390px,38vw,510px);object-fit:cover}
+@media(max-width:1050px) and (min-width:761px){.intro.section-pad{padding-left:6%;padding-right:6%}.intro{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4%}.intro-main h2{font-size:clamp(40px,4.5vw,52px)}.intro-visual img{height:380px}}
+@media(max-width:760px){.intro.section-pad{padding-left:7%;padding-right:7%}.intro{display:block}.intro-main h2{font-size:49px}.intro-visual{margin:32px 0 0}.intro-visual img{height:auto;aspect-ratio:1.3/1}}
