@@ -203,3 +203,27 @@ body{font-size:15px}
   .studio-stats-two{padding:22px 6%}
   .studio-stats-two>div>span{font-size:8px}
 }
+
+/* Brand lockup and reference-matched first hero slide */
+.brand-header{gap:18px;flex-shrink:0}
+.site-header .brand-header .brand-logo{width:215px;height:82px}
+.brand-divider{display:block;width:1px;height:46px;background:#5e5040;opacity:.8}
+.brand-tagline{font:italic 25px/1.15 var(--serif);letter-spacing:-.02em;color:#28231f;white-space:nowrap}
+.hero-content{max-width:760px}
+.hero-content .eyebrow{margin-bottom:20px}
+.hero h1{max-width:760px}
+.hero .hero-promise{font:clamp(17px,1.8vw,24px)/1.4 var(--serif);letter-spacing:0;color:#fff7e9;margin:14px 0 28px;white-space:nowrap}
+.hero-promise span{color:#e5b847;padding:0 8px;font:500 .9em var(--sans)}
+.hero .hero-actions{margin-top:0}
+@media(max-width:1050px){
+  .brand-header{gap:12px}
+  .site-header .brand-header .brand-logo{width:185px;height:74px}
+  .brand-tagline{font-size:21px}
+}
+@media(max-width:760px){
+  .site-header .brand-header .brand-logo{width:178px;height:76px}
+  .brand-header{gap:0}
+  .brand-divider,.brand-tagline{display:none}
+  .hero .hero-promise{font-size:16px;line-height:1.6;white-space:normal;max-width:360px}
+  .hero-promise span{padding:0 3px}
+}
