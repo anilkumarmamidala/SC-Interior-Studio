@@ -107,3 +107,99 @@ body{font-size:15px}
 
 /* Trial: warm beige background across the full header */
 .site-header{background:#e9e2d8;border-bottom-color:#d7cbbd}
+
+/* Homepage refresh: warm contact bar, service shortcuts and philosophy cards */
+.announcement{height:46px;padding:0 4.2%;justify-content:space-between;background:#29231e;color:#f7f2e9;font-size:12px;letter-spacing:0}
+.announcement-contact{display:flex;align-items:center;gap:24px}
+.announcement-contact a,.announcement-contact>span{display:flex;align-items:center;gap:10px;color:#f7f2e9}
+.announcement-contact a>span,.announcement-contact>span>b{font-size:19px;color:#dfb34e;font-weight:600}
+.announcement-contact i{height:23px;border-left:1px solid #81796d}
+.announcement .announcement-cta{display:inline-flex;gap:10px;align-items:center;color:#e5bf6b}
+.announcement-cta span{font-size:17px}
+.site-header{height:94px;padding:0 4.2%;background:#fff8ef}
+.site-header .brand-logo{width:245px;height:88px;object-fit:contain}
+.nav-links{gap:clamp(14px,2vw,29px);font-size:12px;color:#24221e}
+.nav-links .nav-cta{border:0;border-radius:28px;background:#dcae43;padding:13px 22px;color:#211c15;font-size:13px;font-weight:600}
+.nav-links .nav-cta:hover{background:#efc766;color:#211c15}
+.hero{height:min(640px,calc(100vh - 140px));min-height:520px}
+.hero-content{left:5.5%;max-width:700px;top:48%;transform:translateY(-45%)}
+.hero h1{font-size:clamp(48px,6.1vw,84px);line-height:1.04;letter-spacing:-.035em}
+.hero h1 em{color:#e1b342}
+.hero-copy{font:clamp(16px,1.7vw,22px)/1.55 var(--serif);max-width:none;color:#fff8ef;margin:17px 0 28px}
+.hero-content .eyebrow{font-size:15px;letter-spacing:.2em;color:#efc252}
+.hero .button-light{border-radius:32px;background:#e6b740;color:#231e17;padding:17px 25px;font-size:14px;font-weight:600}
+.hero .button-light:hover{background:#f0ca65}
+.hero-note{display:none}
+.hero-caption{display:none}
+.service-shortcuts{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));padding:19px 3.5%;background:#fff8ef;border-bottom:1px solid #e9ddc9}
+.service-shortcuts>a{display:flex;min-height:94px;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;border-right:1px solid #bd9350;color:#28231d;transition:background .2s,color .2s}
+.service-shortcuts>a:last-child{border-right:0}
+.service-shortcuts>a:hover{background:#f3e8d6;color:#96651f}
+.service-shortcuts>a span{font:32px/1 var(--serif);color:#a6752e}
+.service-shortcuts>a b{font-size:12px;line-height:1.4;font-weight:500}
+.philosophy{grid-template-columns:1.2fr repeat(3,minmax(0,1fr)) 1.1fr;gap:12px;align-items:center;padding:45px 4.2%;background:#fffaf3}
+.philosophy-copy{padding:8px 18px 8px 0}
+.philosophy-copy .eyebrow{margin-bottom:10px}
+.philosophy-copy .eyebrow:before{content:"";display:inline-block;width:36px;border-top:2px solid var(--gold);vertical-align:middle;margin-right:9px}
+.philosophy-copy h2{font:clamp(28px,3vw,42px)/1.13 var(--serif);letter-spacing:-.025em}
+.philosophy-copy h2 em{color:#a97830}
+.philosophy-copy>p:not(.eyebrow){font-size:13px;line-height:1.6;color:#4f4a42}
+.button-outline{border:1px solid #a97830;border-radius:24px;padding:10px 18px;font-size:12px;color:#34281c}
+.button-outline span{margin-left:10px;color:#a97830}
+.philosophy-card{position:relative;display:block;height:222px;overflow:hidden;border-radius:11px;background:#e8ded1}
+.philosophy-card img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .45s}
+.philosophy-card:hover img{transform:scale(1.05)}
+.philosophy-card>span{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;background:linear-gradient(transparent,rgba(24,22,18,.8));color:white;font-size:14px;font-weight:500}
+.philosophy-card b{float:right}
+.philosophy-note{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:15px;background:radial-gradient(ellipse at 100% 0%,#eee5d7,transparent 60%)}
+.philosophy-note>span{font-size:8px;letter-spacing:.19em;color:#94682e}
+.philosophy-note p{font:italic clamp(22px,2vw,30px)/1.3 var(--serif);color:#9a6e2e;margin:13px 0}
+.philosophy-note p em{font-weight:600}
+.philosophy-note>a{font-size:10px;border-bottom:1px solid #b58b4c;padding-bottom:5px}
+.studio-stats-two{grid-template-columns:repeat(2,minmax(0,1fr));padding:25px 7%;background:#f0e7d8}
+.studio-stats-two>div{align-items:center;justify-content:center;padding:0 15px;text-align:center}
+.studio-stats-two>div:first-child{padding-left:15px}
+.studio-stats-two>div:last-child{border:0}
+.studio-stats-two strong{font-size:28px;color:#a97830}
+.studio-stats-two>div>span{font-size:10px;color:#5d5346;letter-spacing:.14em}
+@media(max-width:1050px){
+  .site-header{padding:0 3%}
+  .site-header .brand-logo{width:205px}
+  .nav-links{gap:13px;font-size:10px}
+  .nav-links .nav-cta{padding:11px 15px;font-size:11px}
+  .philosophy{grid-template-columns:1fr 1fr 1fr;gap:12px}
+  .philosophy-copy{grid-column:1}
+  .philosophy-note{grid-column:3}
+  .philosophy-card{height:205px}
+}
+@media(max-width:760px){
+  .announcement{height:34px;padding:0 6%;font-size:9px}
+  .announcement-contact{gap:9px}
+  .announcement-contact a,.announcement-contact>span{gap:5px}
+  .announcement-contact>span,.announcement-contact i,.announcement-cta{display:none}
+  .announcement-contact a>span{font-size:14px}
+  .site-header{height:80px;min-height:80px;padding:0 5%}
+  .site-header .brand-logo{width:178px;height:76px}
+  .nav-links{top:79px}
+  .hero{height:calc(86vh - 105px);min-height:520px}
+  .hero-content{left:7%;right:7%;top:47%;max-width:600px}
+  .hero h1{font-size:clamp(43px,11vw,65px)}
+  .hero-content .eyebrow{font-size:11px}
+  .hero-copy{font-size:17px;max-width:330px;margin:15px 0 23px}
+  .hero .button-light{padding:14px 19px;font-size:12px}
+  .service-shortcuts{grid-template-columns:repeat(4,minmax(0,1fr));padding:8px 4%}
+  .service-shortcuts>a{min-height:86px;border-right:1px solid #d8c5a4}
+  .service-shortcuts>a:nth-child(4n){border-right:0}
+  .service-shortcuts>a:nth-child(n+5){border-top:1px solid #e7d7bd}
+  .service-shortcuts>a span{font-size:26px}
+  .service-shortcuts>a b{font-size:10px}
+  .philosophy{grid-template-columns:1fr 1fr;padding:48px 6%;gap:12px}
+  .philosophy-copy{grid-column:1/-1;padding:0 0 8px}
+  .philosophy-copy h2{font-size:37px}
+  .philosophy-copy>p:not(.eyebrow){max-width:430px}
+  .philosophy-card{height:180px}
+  .philosophy-card:last-of-type{display:none}
+  .philosophy-note{grid-column:1/-1;min-height:130px}
+  .studio-stats-two{padding:22px 6%}
+  .studio-stats-two>div>span{font-size:8px}
+}
