@@ -227,3 +227,20 @@ body{font-size:15px}
   .hero .hero-promise{font-size:16px;line-height:1.6;white-space:normal;max-width:360px}
   .hero-promise span{padding:0 3px}
 }
+
+/* Header brand lockup sized to match the supplied reference */
+.brand-header{gap:10px}
+.site-header .brand-header .brand-logo{width:134px;height:74px;object-fit:contain}
+.brand-divider{height:40px;background:#766858}
+.brand-tagline{font:italic 18px/1.15 var(--serif);letter-spacing:-.035em}
+@media(max-width:1050px){
+  .brand-header{gap:8px}
+  .site-header .brand-header .brand-logo{width:128px;height:70px}
+  .brand-tagline{font-size:16px}
+}
+@media(max-width:760px){
+  .brand-header{gap:7px}
+  .site-header .brand-header .brand-logo{width:112px;height:67px}
+  .brand-divider{display:block;height:34px}
+  .brand-tagline{display:block;font-size:13px;max-width:145px;white-space:nowrap}
+}
