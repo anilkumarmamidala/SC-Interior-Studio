@@ -5,6 +5,12 @@ function clean(value, maxLength) {
   return typeof value === "string" ? value.trim().slice(0, maxLength) : "";
 }
 
+function senderAddressWithName(configuredFrom, senderName) {
+  const address = configuredFrom.match(/<([^<>]+)>/)?.[1]?.trim() || configuredFrom.trim();
+  const safeName = senderName.replace(/[\r\n<>\"]/g, " ").replace(/\s+/g, " ").trim();
+  return `${safeName} <${address}>`;
+}
+
 module.exports = async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") {
@@ -46,7 +52,7 @@ module.exports = async function handler(req, res) {
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from, to: [DESTINATION], reply_to: enquiry.email, subject: `Website enquiry from ${enquiry.name}`, text }),
+      body: JSON.stringify({ from: senderAddressWithName(from, enquiry.name), to: [DESTINATION], reply_to: enquiry.email, subject: `Website enquiry from ${enquiry.name}`, text }),
     });
     if (!response.ok) {
       console.error("Resend rejected a contact enquiry with status", response.status);
