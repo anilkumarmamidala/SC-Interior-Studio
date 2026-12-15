@@ -441,3 +441,4 @@ body{font-size:15px}
 .footer-three .footer-bottom>span:first-child{grid-column:2;text-align:center}
 .footer-three .footer-bottom>a{grid-column:3;justify-self:end}
 @media(max-width:760px){.footer-three .footer-bottom{grid-template-columns:1fr auto 1fr;gap:8px}.footer-three .footer-bottom>span:first-child{white-space:nowrap}.footer-three .footer-bottom>a{white-space:nowrap}}
+@media(max-width:420px){.announcement-contact .announcement-secondary-phone{display:none}}

@@ -4,7 +4,7 @@ const lowOutput=document.querySelector('#estimate-low');
 const highOutput=document.querySelector('#estimate-high');
 const summaryOutput=document.querySelector('#estimate-summary');
 const quoteLink=document.querySelector('#guide-quote');
-let packageRate=1199,packageName='Basic';
+let packageRate=499,packageName='Basic';
 const rupees=value=>'₹'+Math.round(value).toLocaleString('en-IN');
 function updateGuide(){
   const area=Number(areaInput.value),base=area*packageRate;
